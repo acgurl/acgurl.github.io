@@ -31,11 +31,6 @@ nav:
         - name: Halo
           link: https://www.acgurl.link
           icon: /img/pwa/favicon.ico
-    - title: 推荐
-      item:
-        - name: Evolution Host
-          link: https://evolution-host.com
-          icon: https://evolution-host.com/images/branding/newLogoBlack.png
 
 # mourn （哀悼日，指定日期网站简单变灰，不包括滚动条）
 # 注意： 仅网站首页变灰，其他页面正常显示
