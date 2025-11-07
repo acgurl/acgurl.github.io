@@ -1199,7 +1199,7 @@ CDN:
   # For example: https://cdn.staticfile.org/${cdnjs_name}/${version}/${min_cdnjs_file}
   custom_format: # https://npm.elemecdn.com/${name}@latest/${file}
 
- option:
+  option:
     # main_css:
     # main:
     # utils:
