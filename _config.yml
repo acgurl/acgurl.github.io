@@ -158,6 +158,18 @@ envelope_comment:
     type: envelope
     
 algolia:
-  applicationID: '0CM9DZ0Z71'
-  apiKey: '59fdc51587932b2ccb1db5b2c2c91488'
+  appId: '0CM9DZ0Z71'
+  adminApiKey: '59fdc51587932b2ccb1db5b2c2c91488'
   indexName: 'acgurl'
+  chunkSize: 5000
+  fields:
+    - title
+    - content:strip:truncate,0,500
+    - excerpt:strip
+    - date
+    - updated
+    - slug
+    - tags
+    - categories
+    - permalink
+    - path
