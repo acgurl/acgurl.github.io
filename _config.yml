@@ -159,7 +159,8 @@ envelope_comment:
     
 algolia:
   appId: '0CM9DZ0Z71'
-  adminApiKey: '59fdc51587932b2ccb1db5b2c2c91488'
+  apiKey: "59fdc51587932b2ccb1db5b2c2c91488"
+  adminApiKey: "770fc80af9b8719727e86ca87cb2a539"
   indexName: 'acgurl'
   chunkSize: 5000
   fields:
