@@ -1199,7 +1199,7 @@ CDN:
   # For example: https://cdn.staticfile.org/${cdnjs_name}/${version}/${min_cdnjs_file}
   custom_format: # https://npm.elemecdn.com/${name}@latest/${file}
 
-  option:
+ option:
     # main_css:
     # main:
     # utils:
@@ -1218,7 +1218,7 @@ CDN:
     # pjax:
     # blueimp_md5:
     # valine:
-    twikoo: https://s4.zstatic.net/ajax/libs/twikoo/1.6.44/twikoo.all.min.js
+    # twikoo:
     # waline_js:
     # waline_css:
     # sharejs:
@@ -1264,3 +1264,4 @@ CDN:
     # waterfall:
     # ali_iconfont_css:
     # accesskey_js:
+    # colorthief:
