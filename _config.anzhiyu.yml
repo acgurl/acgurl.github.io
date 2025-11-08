@@ -1264,4 +1264,4 @@ CDN:
     # waterfall:
     # ali_iconfont_css:
     # accesskey_js:
-    # colorthief:
+    colorthief: https://cdn.bootcdn.net/ajax/libs/color-thief/2.6.0/color-thief.umd.js
