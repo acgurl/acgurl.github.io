@@ -180,3 +180,4 @@ algolia:
 aplayer:
   meting: true
   asset_inject: false
+  meting_api: https://music.acgurl.link/api
