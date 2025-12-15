@@ -16,7 +16,7 @@
     "@fortawesome/fontawesome-free": "^6.6.0",
     "hexo": "^7.3.0",
     "hexo-algoliasearch": "^2.0.1",
-    "hexo-bilibili-bangumi": "^2.0.1",
+    "hexo-bilibili-bangumi": "^2.0.2",
     "hexo-butterfly-envelope": "^1.0.15",
     "hexo-fontawesome": "^2.4.0",
     "hexo-generator-archive": "^2.0.0",
