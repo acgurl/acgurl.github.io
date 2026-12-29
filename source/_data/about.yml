@@ -1,6 +1,6 @@
 - class_name: 关于页
   subtitle: 我等必将复起 古木已发新枝🌳
-  avatarImg: https://www.acgurl.link/img/pwa/512.png
+  avatarImg: /img/pwa/512.png
   avatarSkills:
     left:
       - 🤖️ 数码科技爱好者
@@ -57,7 +57,7 @@
   personalities:
     author_name: 调停者
     personality_type: INFP
-    photo_url: https://api.acgurl.link/img?type=xqh&style=.webp
+    photo_url: /img/pwa/512.png
     personality_img: https://wmimg.com/i/781/2024/10/671342d4165d4.png
     name_url: https://www.16personalities.com/ch/infp-%E4%BA%BA%E6%A0%BC
   maxim:

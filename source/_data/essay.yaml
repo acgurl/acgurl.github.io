@@ -5,7 +5,7 @@
   buttonLink: /about/
   limit: 30
   home_essay: true
-  top_background: https://dogecloud.acgurl.link/ys/essay.webp
+  top_background: /img/1.svg
   essay_list:
     - content: 原神四周年快乐！
       date: 2024/08/28
@@ -19,7 +19,5 @@
       date: 2024/06/06
     - content: 《崩坏：星穹铁道》一周年快乐！
       date: 2024/03/27
-      image: 
-      - https://dogecloud.acgurl.link/xq/xqyzn.webp
     - content: HELLO,WORLD
       date: 2023/11/25
