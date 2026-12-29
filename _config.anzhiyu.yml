@@ -318,7 +318,7 @@ comments:
   card_post_count: true # Display comment count in Home Page
 
 twikoo:
-  envId: https://twikoo.acgurl.link/.netlify/functions/twikoo
+  envId: https://twikoo.acgurl.workers.dev
   region:
   visitor: true
   option:
