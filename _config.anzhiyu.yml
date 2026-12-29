@@ -157,7 +157,9 @@ cover:
   position: left
   # When cover is not set, the default cover is displayed (当没有设置cover时，默认的封面显示)
   default_cover:
-     - /img/1.svg
+     - https://t.alcy.cc/ycy
+     - https://www.loliapi.com/acg/
+     - https://api.mtyqx.cn/tapi/random.php
 
 # Replace Broken Images (替换无法显示的图片)
 error_img:
