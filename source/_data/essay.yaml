@@ -5,7 +5,7 @@
   buttonLink: /about/
   limit: 30
   home_essay: true
-  top_background: /img/1.svg
+  top_background: https://t.alcy.cc/ycy
   essay_list:
     - content: 原神四周年快乐！
       date: 2024/08/28
