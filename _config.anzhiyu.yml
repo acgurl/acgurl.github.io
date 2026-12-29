@@ -469,10 +469,6 @@ footer:
         text: 主题
       # - link: https://image.anheyu.com
       #   text: 图床
-      - link: https://beian.mps.gov.cn/#/query/webSearch
-        text: 豫公网安备41112102000178号
-      - link: https://beian.miit.gov.cn/
-        text: 豫ICP备2023024848号
     subTitle:
       enable: true
       # Typewriter Effect (打字效果)
